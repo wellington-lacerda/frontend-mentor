@@ -1,0 +1,54 @@
+.social-cards {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+.social-card {
+  background-color: var(--color-very-dark);
+  color: var(--color-light-grayish);
+  padding: 2rem;
+  min-width: 17rem;
+  max-width: 22rem;
+  border-radius: 0.5rem;
+  text-align: left;
+}
+.social-card__perfil {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+.social-card__avatar {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+}
+.social-card__name {
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 0.2rem;
+}
+.social-card__role {
+  color: var(--color-soft-pink);
+}
+.social-card p {
+  font-weight: var(--fw-regular);
+  line-height: 1.5rem;
+}
+@media screen and (min-width:90rem){
+  .social-cards {
+    gap:2rem;
+  }
+  .social-card-primary {
+    margin-bottom: 2rem;
+  }
+  .social-card-secundary {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+  .social-card-tertiary {
+    margin-top: 2rem;
+  }  
+}

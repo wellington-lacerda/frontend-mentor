@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+:root {
+  --Gradient: #ffa399, #ff4d97;
+
+  --Blue200: #dddbff;
+  --Grayish-Blue: #848794;
+  --Blue850: #1d2c67;
+  --Blue900: #0c122c80;
+  --Blue950: #0c122c;
+  --White: #fff;
+
+  --FS: 14px;
+  --FF: "Raleway", Arial, Sans-serif;
+  --normal: 400;
+  --bold: 700;
+}

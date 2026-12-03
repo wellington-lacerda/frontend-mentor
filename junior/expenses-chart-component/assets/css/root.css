@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+:root {
+  --Red500: #ec775f;
+  --Blue300: #87bec4;
+  
+  --Brown950: #382314;
+  --Brown400: #93867b;
+  --Red100: #f9ece1;
+  
+  --fs: 18px;
+  
+  --ff: 'DM Sans', Arial, Helvetica, Sans-serif;
+  
+  --normal: 400; 
+  --bold:700;
+  
+  --porcent: 0;
+  --money: "";
+}

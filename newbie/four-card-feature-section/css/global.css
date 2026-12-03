@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+*::before,
+*::after,
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* colors */
+  --color-red: #ea5353;
+  --color-cyan: #45d3d3;
+  --color-orange: #fcaf4a;
+  --color-blue: #549ef2;
+
+  --color-grey-500: #4c4e61;
+  --color-grey-400: #697077;
+  --color-white: #fff;
+  
+  /* fonts */
+  --font-sans: 'Poppins', Sans-serif;
+  
+  --fw-extralight: 200;
+  --fw-regular: 400;
+  --fw-semibold: 600;
+  
+  /* shadow */
+  --shadow-sm: 0 15px 25px -5px hsla(213, 47%, 67%, 0.45);
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-grey-400);
+  font-weight: var(--fw-regular);
+  display: grid;
+  width: 100%;
+  min-height: 100vh;
+  place-items: center;
+  place-content: center;    
+  padding: 2rem;
+}

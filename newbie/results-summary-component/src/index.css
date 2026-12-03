@@ -1,0 +1,42 @@
+@charset "UTF-8";
+@import "tailwindcss";
+@font-face  {
+  font-family: 'hankenGrotesk';
+  src: url('/public/assets/fonts/HankenGrotesk-VariableFont_wght.ttf') format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@theme {
+  /* colors */
+  --color-light-red: #ff5757;
+  --color-orangey-yellow: #ffb01f;
+  --color-green-teal: #00bd91;
+  --color-gobalt-blue: #1125d4;
+  
+  --color-violet-blue: #4e21ca; 
+  --color-persian-blue: #2421ca00; 
+  
+  /* neutral */
+  --color-white: #fff;
+  --color-pale-blue: #ebf1ff;
+  --color-light-lavender: #c8c7ff;
+  --color-dark-gray-blue: #303b5a;
+  
+  /* fonts */
+  --font-sans: 'hankenGrotesk', Sans-serif;
+}
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-pale-blue);
+  font-weight: 500;
+}
+@media screen and (min-width:40rem){
+  body {
+    display: grid;
+    place-items:center;
+    width: 100%;
+    min-height: 100vh;
+    padding: 2rem;
+  }
+}

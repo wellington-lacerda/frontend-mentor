@@ -1,0 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap");
+:root {
+  --Orange500: #fb7413;
+  --White: #fff;
+  --Grey500: #959eac;
+  --Grey900: #252d37;
+  --Grey925: #1b232d;
+  --Grey950: #121417;
+
+  --FS: 15px; /* (paragraph) */
+  --FF: "Overpass", Arial, Sans-serif;
+  --normal: 400;
+  --bold: 700;
+}

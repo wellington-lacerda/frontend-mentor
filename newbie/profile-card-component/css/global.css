@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@400,700&display=swap");
+*::before,
+*::after,
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  /* colors */
+  --color-white: #fff;
+  --color-blue-600: #19a2ae;
+  --color-navy-950: #2d3248;
+  --color-gray-500: #6a6f81;
+  --color-gray-100: #e9eaed;
+
+  /* fonts */
+  --font-sans: 'Kumbh Sans', Sans-serif;
+  --fw-regular: 400;
+  --fw-bold: 700;
+}
+body {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: 100vh;
+  padding: 1.2rem;
+  background-color: var(--color-blue-600);
+  background-image:
+    url("../images/bg-pattern-top.svg"),
+    url("../images/bg-pattern-bottom.svg");
+  background-repeat: no-repeat, no-repeat;
+  background-size: clamp(37.5rem, 70vw, 61.125rem), clamp(37.5rem, 70vw, 61.125rem);
+  background-position:
+    right 50vw bottom 40vh,
+    left 50vw top 45vh;
+  overflow: hidden;
+  font-family: var(--font-sans);
+  font-weight: var(--fw-regular);
+  color: var(--color-navy-950);
+}

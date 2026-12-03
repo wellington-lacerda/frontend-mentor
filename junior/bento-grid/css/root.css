@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+:root {
+  --Purple100: #dacffc;
+  --Purple500: #7650dc;
+  --Yellow100: #f9eee1;
+  --Yellow500: #ffcb6b;
+  --Grey100: #f0f0f0;
+  --Grey200: #fafafa;
+  --White: #fff;
+  --Black: #121212;
+
+  --FS: 18px; /* (paragraph) */
+  --FF: "DM Sans", Arial, Sans-serif;
+  --normal1: 400;
+  --normal2: 500;
+}

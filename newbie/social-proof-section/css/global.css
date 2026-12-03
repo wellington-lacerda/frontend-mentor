@@ -1,0 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap");
+*::before,
+*::after,
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  /* colors */
+  --color-very-dark: #502050;
+  --color-soft-pink: #ee68a4;
+  --color-dark-grayish: #937b92;
+  --color-light-grayish: #f7f2f7;
+  --color-white: #fff;
+
+  /* fonts */
+  --font-sans: 'League Spartan', Sans-serif;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-bold: 700;
+}
+body {
+  font-family: var(--font-sans);
+  font-weight: var(--fw-medium);
+  background-color: var(--color-white);
+  width: 100%;
+  padding: 1.5rem;
+  background-image: 
+    url('../images/bg-pattern-top-mobile.svg'),
+    url('../images/bg-pattern-bottom-mobile.svg');
+  background-position: 
+    top left, 
+    bottom right;
+  background-repeat: no-repeat;
+}
+@media screen and (min-width:40rem){
+  body {
+    display: grid;
+    min-height: 100vh;
+    place-items:center;
+    max-width: 90rem;
+    margin: auto;
+    padding: 3rem;
+    background-image: 
+      url('../images/bg-pattern-top-desktop.svg'),
+      url('../images/bg-pattern-bottom-desktop.svg');
+  }
+}

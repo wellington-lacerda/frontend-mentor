@@ -1,0 +1,107 @@
+.logo {
+  width: 10rem;
+}
+.illustration-mockups {
+  width: 100%;
+}
+.card-introductory {
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 3rem;
+}
+.card-body {
+  color: var(--color-white);
+  text-align: center;
+}
+h1 {
+  margin-bottom: 1rem;
+  font-size: clamp(1.5rem, 5vw, 2.4rem);
+  line-height: clamp(2.3rem, 5vw, 3.5rem);
+  font-weight: var(--fw-semibold);
+}
+.lead {
+  line-height: 1.5rem;
+  margin-bottom: 2rem;
+  font-family: var(--font-secundary);
+  font-size: 1.0625rem;
+  opacity: .8;
+}
+.btn-login {
+  padding: .8rem;
+  width: 14rem;
+  border-radius: 2rem;
+  color: var(--color-purple-700);
+  background-color: var(--color-white);
+  font-family: var(--font-primary);
+  font-weight: var(--fw-semibold);
+  box-shadow: var(--lg-shadow);
+  border: none;
+  margin: auto;
+  transition: .5s ease-in-out;
+}
+.btn-login:active {
+  background-color: var(--color-magenta-400);
+  color: var(--color-white);
+  transform: translateY(5px);
+  box-shadow: none;
+}
+.social-links {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+.social-links__link {
+  width: clamp(2rem, 5vw, 3rem);
+  height: clamp(2rem, 5vw, 3rem);
+  color: var(--color-white);
+  border: 1px solid var(--color-white);
+  padding: .5rem;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  object-fit: cover;
+  object-position: center center;
+}
+.social-links__link:active {
+  color: var(--color-magenta-400);
+  border-color: var(--color-megenta-400);
+}
+
+@media screen and (min-width:60rem){
+  .logo {
+    width: 14rem;
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+  }
+  .card-introductory {
+    display: grid;
+    grid-template-columns: 55% 45%;
+    gap: 2rem;
+  }
+  .card-body {
+    padding: 2rem;
+    text-align: left;
+  }
+  .btn-login {
+    width: 12rem;
+    padding: 1rem;
+  }
+}
+
+@media screen and (min-width:90rem){
+  .btn-login:hover {
+    background-color: var(--color-magenta-400);
+    color: var(--color-white);
+    cursor: pointer;
+  }
+  .social-links {
+    justify-content: flex-end;
+  }
+  .social-links__link:hover {
+    color: var(--color-magenta-400);
+    border-color: var(--color-megenta-400);
+  }
+}

@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+:root {
+  --Navy850: #1c2431; /* (intro and email sign up background) */
+  --Navy900: #181f2a; /* (main background) */
+  --Navy950: #0b1523; /* (footer background) */
+  --Navy800: #202a3c; /* (testimonials background) */
+
+  /* inside call-to-action gradient */
+  --Teal200: #65e2d9;
+  --Cyan500: #339ecc;
+  --Red500: #ff4242; /* (error) */
+
+  --White: #fff;
+
+  --FS: 14px;
+  --FSP: 15.5px;
+  --small: 12px;
+  --FF1: "Raleway", Arial, Sans-serif;
+  --FF2: "Open Sans", Arial, Sans-serif;
+  --normal: 400;
+  --semibold: 700;
+}

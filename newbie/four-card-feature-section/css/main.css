@@ -1,0 +1,64 @@
+.intro__title {
+  font-size: clamp(1.6rem, 5vw, 2.3rem);
+  margin-bottom: 1rem;
+}
+.intro__subtitle {
+  font-weight: var(--fw-extralight);
+}
+.intro__description {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+.card-feature__title {
+  font-weight: var(--fw-semibold);
+  color: var(--color-grey-500);
+  font-size: 1.4rem;
+}
+.card-feature-section, 
+.card-columns {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  gap: 2.5rem;
+}
+.card-feature {
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: var(--shadow-sm);
+  border-top-style: solid;
+  border-top-width: 5px;
+  background-color: var(--color-white);
+}
+.box-image {
+  text-align: right;
+}
+.card-feature__description {
+  font-size: .9375rem;
+  padding-bottom: 2rem;
+}
+.card-team-supervisor {
+  border-color: var(--color-cyan);
+}
+.card-team-builder {
+  border-color: var(--color-red);
+}
+.card-karma {
+  border-color: var(--color-orange);
+}
+.card-calculator {
+  border-color: var(--color-blue);
+}
+
+@media screen and (min-width:40rem){
+  .intro {
+    width: 35rem;
+  }
+  .intro__title {
+    text-align: center;
+  }
+  .card-feature-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 70rem;
+  }
+}
