@@ -1,6 +1,8 @@
 .card-main {
   border-radius: 0.5rem;
   overflow: hidden;
+  min-width: 15rem;
+  max-width: 25rem;
 }
 h1 {
   position: absolute;
@@ -58,10 +60,11 @@ h1 {
 .btn-tertiary {
   color: var(--color-green-950);
 }
-@media screen and (min-width: 40rem) {
+@media screen and (min-width: 50rem) {
   .card-main {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
+    max-width: 100%;
   }
   .card-columns {
     max-width: 19rem;

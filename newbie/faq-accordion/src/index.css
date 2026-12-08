@@ -1,0 +1,53 @@
+@charset 'UTF-8';
+@import "tailwindcss";
+@font-face {
+  font-family: 'Work Sans';
+  src: url("/assets/fonts/WorkSans-VariableFont_wght.ttf")
+    format("truetype");
+  font-weight: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Work Sans Italic';
+  src: url("/assets/fonts/WorkSans-Italic-VariableFont_wght.ttf")
+    format("truetype");
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@theme {
+  /* colors */
+  --color-white: #fff;
+  --color-purple-100: #f9f0ff;
+  --color-purple-600: #8c6991;
+  --color-purple: #d940ff;
+  --color-purple-950: #2f1533;
+
+  /* fonts */
+  --font-sans: "Work Sans", Sans-serif;
+  --font-sans-italic: "Work Sans Italic", Sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-purple-100);
+    background-image: url("/assets/images/background-pattern-mobile.svg");
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: 100% auto;
+    display: grid;
+    place-items: center;
+    min-height: 100dvh;
+    padding: 1.2rem;
+  }
+
+  @media screen and (min-width: 40rem) {
+    body {
+      background-image: url("/assets/images/background-pattern-desktop.svg");
+      background-size: 100% auto;
+    }
+  }
+}
